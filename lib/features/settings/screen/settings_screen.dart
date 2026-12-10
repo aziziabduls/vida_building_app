@@ -7,6 +7,9 @@ import 'package:vida_building_app/features/auth/controller/auth_controller.dart'
 import 'package:vida_building_app/features/settings/controller/settings_controller.dart';
 import 'package:vida_building_app/features/settings/widget/language_picker_sheet.dart';
 import 'package:vida_building_app/features/settings/widget/logout_confirm_dialog.dart';
+import 'package:vida_building_app/features/settings/widget/settings_account_section.dart';
+import 'package:vida_building_app/features/settings/widget/settings_language_tile.dart';
+import 'package:vida_building_app/features/settings/widget/settings_logout_button.dart';
 
 class SettingsScreen extends ConsumerWidget {
   const SettingsScreen({super.key});
@@ -41,9 +44,9 @@ class SettingsScreen extends ConsumerWidget {
     final l10n = AppLocalizations.of(context);
     final session = ref.watch(authControllerProvider);
     final currentLanguage = ref.watch(localeControllerProvider);
-    final logoutState = ref.watch(logoutControllerProvider);
-    final isLoggingOut = logoutState.isLoading;
-    final theme = Theme.of(context);
+    final isLoggingOut = ref.watch(
+      logoutControllerProvider.select((state) => state.isLoading),
+    );
 
     ref.listen<AuthSession?>(authControllerProvider, (_, next) {
       if (next == null && context.mounted) {
@@ -64,74 +67,19 @@ class SettingsScreen extends ConsumerWidget {
     });
 
     return Scaffold(
-      appBar: AppBar(
-        title: Text(l10n.settingsTitle),
-      ),
+      appBar: AppBar(title: Text(l10n.settingsTitle)),
       body: ListView(
         padding: const EdgeInsets.symmetric(vertical: 8),
         children: [
-          if (session != null) ...[
-            Padding(
-              padding: const EdgeInsets.fromLTRB(16, 8, 16, 4),
-              child: Text(
-                l10n.accountSection,
-                style: theme.textTheme.labelLarge?.copyWith(
-                  color: theme.colorScheme.primary,
-                ),
-              ),
-            ),
-            ListTile(
-              leading: CircleAvatar(
-                child: Text(
-                  session.user.fullName.isNotEmpty
-                      ? session.user.fullName[0].toUpperCase()
-                      : '?',
-                ),
-              ),
-              title: Text(session.user.fullName),
-              subtitle: Text(session.user.email),
-            ),
-            const Divider(),
-          ],
-          Padding(
-            padding: const EdgeInsets.fromLTRB(16, 8, 16, 4),
-            child: Text(
-              l10n.preferencesSection,
-              style: theme.textTheme.labelLarge?.copyWith(
-                color: theme.colorScheme.primary,
-              ),
-            ),
+          if (session != null) SettingsAccountSection(user: session.user),
+          SettingsLanguageTile(
+            currentLanguage: currentLanguage,
+            enabled: !isLoggingOut,
+            onTap: () => _showLanguagePicker(context, ref, currentLanguage),
           ),
-          ListTile(
-            leading: const Icon(Icons.language_outlined),
-            title: Text(l10n.languageTitle),
-            subtitle: Text(currentLanguage.nativeName),
-            trailing: const Icon(Icons.chevron_right),
-            onTap: isLoggingOut
-                ? null
-                : () => _showLanguagePicker(context, ref, currentLanguage),
-          ),
-          const Divider(),
-          Padding(
-            padding: const EdgeInsets.all(16),
-            child: FilledButton.tonalIcon(
-              onPressed: isLoggingOut
-                  ? null
-                  : () => _confirmLogout(context, ref),
-              style: FilledButton.styleFrom(
-                minimumSize: const Size.fromHeight(48),
-                backgroundColor: theme.colorScheme.errorContainer,
-                foregroundColor: theme.colorScheme.onErrorContainer,
-              ),
-              icon: isLoggingOut
-                  ? const SizedBox(
-                      width: 18,
-                      height: 18,
-                      child: CircularProgressIndicator(strokeWidth: 2),
-                    )
-                  : const Icon(Icons.logout),
-              label: Text(l10n.logoutButton),
-            ),
+          SettingsLogoutButton(
+            isLoading: isLoggingOut,
+            onPressed: () => _confirmLogout(context, ref),
           ),
         ],
       ),

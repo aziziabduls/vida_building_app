@@ -16,7 +16,6 @@ class AuthStorage {
   AuthStorage(this._prefs);
 
   static const _sessionKey = 'auth_session';
-  static const _languageKey = 'app_language';
 
   final SharedPreferences _prefs;
   AuthSession? _memorySession;
@@ -71,11 +70,5 @@ class AuthStorage {
   Future<void> clearSession() async {
     _memorySession = null;
     await _prefs.remove(_sessionKey);
-  }
-
-  String? readLanguageCode() => _prefs.getString(_languageKey);
-
-  Future<void> saveLanguageCode(String code) async {
-    await _prefs.setString(_languageKey, code);
   }
 }
