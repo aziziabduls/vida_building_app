@@ -17,7 +17,9 @@ extension DioExceptionX on DioException {
     DioExceptionType.receiveTimeout ||
     DioExceptionType.connectionError => const NetworkException(),
     DioExceptionType.badResponse => switch (response?.statusCode) {
-      401 => const UnauthorizedException(),
+      401 => UnauthorizedException(
+        _messageFrom(response?.data) ?? 'Sesi berakhir, silakan login lagi',
+      ),
       final code => ServerException(
         _messageFrom(response?.data) ?? 'Server bermasalah',
         statusCode: code,

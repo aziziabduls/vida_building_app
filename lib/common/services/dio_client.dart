@@ -2,9 +2,11 @@ import 'package:dio/dio.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:vida_building_app/common/services/auth_interceptor.dart';
+import 'package:vida_building_app/common/services/storage_service.dart';
 import 'package:vida_building_app/common/values/api_endpoint.dart';
 
 final dioProvider = Provider<Dio>((ref) {
+  final storage = ref.watch(authStorageProvider);
   final dio = Dio(
     BaseOptions(
       baseUrl: ApiEndpoints.baseUrl,
@@ -15,8 +17,7 @@ final dioProvider = Provider<Dio>((ref) {
   );
 
   dio.interceptors.addAll([
-    // ganti dengan sumber token milikmu (secure storage, dll.)
-    AuthInterceptor(() async => null),
+    AuthInterceptor(() async => storage.accessToken),
     if (kDebugMode) LogInterceptor(requestBody: true, responseBody: true),
   ]);
 

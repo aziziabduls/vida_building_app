@@ -8,7 +8,9 @@ class NetworkException extends AppException {
 }
 
 class UnauthorizedException extends AppException {
-  const UnauthorizedException() : super('Sesi berakhir, silakan login lagi');
+  const UnauthorizedException([
+    super.message = 'Sesi berakhir, silakan login lagi',
+  ]);
 }
 
 class ServerException extends AppException {

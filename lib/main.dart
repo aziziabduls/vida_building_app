@@ -1,14 +1,26 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:material_ui/material_ui.dart';
 import 'package:material_3_expressive/material_3_expressive.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+import 'package:vida_building_app/common/localization/app_localizations.dart';
 import 'package:vida_building_app/common/models/app_exception.dart';
+import 'package:vida_building_app/common/services/storage_service.dart';
+import 'package:vida_building_app/features/auth/controller/auth_controller.dart';
+import 'package:vida_building_app/features/auth/screen/login_screen.dart';
 import 'package:vida_building_app/features/home/screen/home_screen.dart';
+import 'package:vida_building_app/features/settings/controller/settings_controller.dart';
 
-void main() {
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  final prefs = await SharedPreferences.getInstance();
+
   runApp(
-    const ProviderScope(
+    ProviderScope(
       retry: _retry,
-      child: MyApp(),
+      overrides: [
+        sharedPreferencesProvider.overrideWithValue(prefs),
+      ],
+      child: const MyApp(),
     ),
   );
 }
@@ -22,11 +34,14 @@ Duration? _retry(int retryCount, Object error) {
   return null;
 }
 
-class MyApp extends StatelessWidget {
+class MyApp extends ConsumerWidget {
   const MyApp({super.key});
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
+    final session = ref.watch(authControllerProvider);
+    final language = ref.watch(localeControllerProvider);
+
     return M3EMaterialApp(
       title: 'My App',
       debugShowCheckedModeBanner: false,
@@ -36,8 +51,14 @@ class MyApp extends StatelessWidget {
       data: M3EThemeData.light(
         seedColor: const Color(0xFF6750A4),
       ),
+      locale: language.locale,
+      supportedLocales: AppLocalizations.supportedLocales,
+      localizationsDelegates: const [
+        AppLocalizations.delegate,
+        ...GlobalMaterialLocalizations.delegates,
+      ],
       drawUnderSystemBars: true,
-      home: const HomeScreen(),
+      home: session == null ? const LoginScreen() : const HomeScreen(),
     );
   }
 }
