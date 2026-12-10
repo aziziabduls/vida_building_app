@@ -1,0 +1,710 @@
+[
+    {
+        "number": 1,
+        "symbol": "H",
+        "name": "Hydrogen",
+        "fact": "Unsur paling melimpah di alam semesta; bahan bakar utama bintang."
+    },
+    {
+        "number": 2,
+        "symbol": "He",
+        "name": "Helium",
+        "fact": "Titik didih terendah dari semua unsur; gas mulia yang ringan dan inert."
+    },
+    {
+        "number": 3,
+        "symbol": "Li",
+        "name": "Lithium",
+        "fact": "Logam alkali paling ringan; komponen utama baterai isi ulang modern."
+    },
+    {
+        "number": 4,
+        "symbol": "Be",
+        "name": "Beryllium",
+        "fact": "Ringan dan kaku; digunakan pada komponen kedirgantaraan dan sinar-X."
+    },
+    {
+        "number": 5,
+        "symbol": "B",
+        "name": "Boron",
+        "fact": "Metaloid keras; dipakai pada kaca tahan panas (borosilikat) dan semikonduktor."
+    },
+    {
+        "number": 6,
+        "symbol": "C",
+        "name": "Carbon",
+        "fact": "Tulang punggung kimia organik; membentuk grafit, intan, dan grafena."
+    },
+    {
+        "number": 7,
+        "symbol": "N",
+        "name": "Nitrogen",
+        "fact": "Menyusun sekitar 78% atmosfer Bumi; penting bagi protein dan pupuk."
+    },
+    {
+        "number": 8,
+        "symbol": "O",
+        "name": "Oxygen",
+        "fact": "Penting untuk respirasi dan pembakaran; unsur paling melimpah di kerak Bumi."
+    },
+    {
+        "number": 9,
+        "symbol": "F",
+        "name": "Fluorine",
+        "fact": "Unsur paling elektronegatif dan sangat reaktif; dipakai pada pasta gigi (fluorida)."
+    },
+    {
+        "number": 10,
+        "symbol": "Ne",
+        "name": "Neon",
+        "fact": "Gas mulia yang memancarkan cahaya merah-oranye terang dalam lampu pelepasan gas."
+    },
+    {
+        "number": 11,
+        "symbol": "Na",
+        "name": "Sodium",
+        "fact": "Logam alkali reaktif; berpadu dengan klorin membentuk garam dapur (NaCl)."
+    },
+    {
+        "number": 12,
+        "symbol": "Mg",
+        "name": "Magnesium",
+        "fact": "Logam ringan; inti molekul klorofil dan bahan paduan ringan."
+    },
+    {
+        "number": 13,
+        "symbol": "Al",
+        "name": "Aluminium",
+        "fact": "Logam paling melimpah di kerak Bumi; tahan korosi dan ringan."
+    },
+    {
+        "number": 14,
+        "symbol": "Si",
+        "name": "Silicon",
+        "fact": "Dasar chip semikonduktor dan panel surya; melimpah di pasir dan kuarsa."
+    },
+    {
+        "number": 15,
+        "symbol": "P",
+        "name": "Phosphorus",
+        "fact": "Penting untuk DNA, ATP, dan pupuk; memiliki alotrop putih, merah, dan hitam."
+    },
+    {
+        "number": 16,
+        "symbol": "S",
+        "name": "Sulfur",
+        "fact": "Padatan kuning khas; dipakai pada vulkanisasi karet dan asam sulfat."
+    },
+    {
+        "number": 17,
+        "symbol": "Cl",
+        "name": "Chlorine",
+        "fact": "Halogen reaktif; banyak digunakan sebagai desinfektan air dan pemutih."
+    },
+    {
+        "number": 18,
+        "symbol": "Ar",
+        "name": "Argon",
+        "fact": "Gas mulia terpadat ketiga di atmosfer; sering dipakai sebagai gas pelindung las."
+    },
+    {
+        "number": 19,
+        "symbol": "K",
+        "name": "Potassium",
+        "fact": "Logam alkali reaktif; esensial bagi fungsi saraf dan otot makhluk hidup."
+    },
+    {
+        "number": 20,
+        "symbol": "Ca",
+        "name": "Calcium",
+        "fact": "Komponen utama tulang, gigi, dan batu kapur (CaCO3)."
+    },
+    {
+        "number": 21,
+        "symbol": "Sc",
+        "name": "Scandium",
+        "fact": "Logam transisi ringan; dipakai pada paduan aluminium berkinerja tinggi."
+    },
+    {
+        "number": 22,
+        "symbol": "Ti",
+        "name": "Titanium",
+        "fact": "Kuat, ringan, dan tahan korosi; umum dipakai pada implan medis dan pesawat."
+    },
+    {
+        "number": 23,
+        "symbol": "V",
+        "name": "Vanadium",
+        "fact": "Memperkuat baja; juga digunakan pada baterai aliran redoks."
+    },
+    {
+        "number": 24,
+        "symbol": "Cr",
+        "name": "Chromium",
+        "fact": "Memberi kilap tahan karat pada baja tahan karat (stainless steel) dan krom."
+    },
+    {
+        "number": 25,
+        "symbol": "Mn",
+        "name": "Manganese",
+        "fact": "Penting untuk produksi baja dan beberapa enzim biologis."
+    },
+    {
+        "number": 26,
+        "symbol": "Fe",
+        "name": "Iron",
+        "fact": "Inti Bumi didominasi besi; bahan baku utama baja dan pengangkut oksigen di hemoglobin."
+    },
+    {
+        "number": 27,
+        "symbol": "Co",
+        "name": "Cobalt",
+        "fact": "Dipakai pada paduan super, pigmen biru, dan katoda baterai tertentu."
+    },
+    {
+        "number": 28,
+        "symbol": "Ni",
+        "name": "Nickel",
+        "fact": "Tahan korosi; dipakai pada stainless steel, koin, dan baterai."
+    },
+    {
+        "number": 29,
+        "symbol": "Cu",
+        "name": "Copper",
+        "fact": "Konduktor listrik dan panas yang sangat baik; berwarna kemerahan."
+    },
+    {
+        "number": 30,
+        "symbol": "Zn",
+        "name": "Zinc",
+        "fact": "Melindungi besi dari karat (galvanisasi) dan penting bagi metabolisme tubuh."
+    },
+    {
+        "number": 31,
+        "symbol": "Ga",
+        "name": "Gallium",
+        "fact": "Mencair di dekat suhu tangan (sekitar 29.8°C); dipakai pada semikonduktor LED."
+    },
+    {
+        "number": 32,
+        "symbol": "Ge",
+        "name": "Germanium",
+        "fact": "Semikonduktor awal yang penting sebelum silikon mendominasi elektronik."
+    },
+    {
+        "number": 33,
+        "symbol": "As",
+        "name": "Arsenic",
+        "fact": "Metaloid yang terkenal beracun; dipakai pada senyawa semikonduktor khusus."
+    },
+    {
+        "number": 34,
+        "symbol": "Se",
+        "name": "Selenium",
+        "fact": "Konduktivitasnya peka cahaya; dipakai pada sel surya dan fotokopi."
+    },
+    {
+        "number": 35,
+        "symbol": "Br",
+        "name": "Bromine",
+        "fact": "Salah satu dari sedikit unsur yang berwujud cair pada suhu ruang."
+    },
+    {
+        "number": 36,
+        "symbol": "Kr",
+        "name": "Krypton",
+        "fact": "Gas mulia; dipakai pada lampu fotografi dan pencahayaan khusus."
+    },
+    {
+        "number": 37,
+        "symbol": "Rb",
+        "name": "Rubidium",
+        "fact": "Logam alkali lunak dan sangat reaktif; dipakai pada jam atom presisi."
+    },
+    {
+        "number": 38,
+        "symbol": "Sr",
+        "name": "Strontium",
+        "fact": "Memberi warna merah terang pada kembang api dan suar."
+    },
+    {
+        "number": 39,
+        "symbol": "Y",
+        "name": "Yttrium",
+        "fact": "Dipakai pada fosfor layar, laser, dan material superkonduktor tertentu."
+    },
+    {
+        "number": 40,
+        "symbol": "Zr",
+        "name": "Zirconium",
+        "fact": "Tahan panas dan korosi; sering dipakai pada kelongsong bahan bakar reaktor nuklir."
+    },
+    {
+        "number": 41,
+        "symbol": "Nb",
+        "name": "Niobium",
+        "fact": "Memperkuat paduan baja dan dipakai pada magnet superkonduktor."
+    },
+    {
+        "number": 42,
+        "symbol": "Mo",
+        "name": "Molybdenum",
+        "fact": "Titik leleh sangat tinggi; meningkatkan kekuatan baja pada suhu tinggi."
+    },
+    {
+        "number": 43,
+        "symbol": "Tc",
+        "name": "Technetium",
+        "fact": "Unsur ringan pertama yang sebagian besar dihasilkan secara sintetis dan radioaktif."
+    },
+    {
+        "number": 44,
+        "symbol": "Ru",
+        "name": "Ruthenium",
+        "fact": "Logam golongan platina; dipakai sebagai katalis dan kontak listrik."
+    },
+    {
+        "number": 45,
+        "symbol": "Rh",
+        "name": "Rhodium",
+        "fact": "Logam mulia langka; bagian penting catalytic converter kendaraan."
+    },
+    {
+        "number": 46,
+        "symbol": "Pd",
+        "name": "Palladium",
+        "fact": "Menyerap hidrogen dengan baik; dipakai pada katalis dan elektronik."
+    },
+    {
+        "number": 47,
+        "symbol": "Ag",
+        "name": "Silver",
+        "fact": "Memiliki konduktivitas listrik tertinggi di antara semua unsur."
+    },
+    {
+        "number": 48,
+        "symbol": "Cd",
+        "name": "Cadmium",
+        "fact": "Logam lunak beracun; dulu banyak dipakai pada baterai nikel-kadmium."
+    },
+    {
+        "number": 49,
+        "symbol": "In",
+        "name": "Indium",
+        "fact": "Dipakai pada lapisan konduktif transparan (ITO) layar sentuh dan LCD."
+    },
+    {
+        "number": 50,
+        "symbol": "Sn",
+        "name": "Tin",
+        "fact": "Dipakai pada solder, pelapis kaleng makanan, dan perunggu."
+    },
+    {
+        "number": 51,
+        "symbol": "Sb",
+        "name": "Antimony",
+        "fact": "Metaloid; dipakai pada paduan tahan api dan semikonduktor."
+    },
+    {
+        "number": 52,
+        "symbol": "Te",
+        "name": "Tellurium",
+        "fact": "Metaloid langka; dipakai pada panel surya tipis dan paduan termoelektrik."
+    },
+    {
+        "number": 53,
+        "symbol": "I",
+        "name": "Iodine",
+        "fact": "Penting untuk hormon tiroid; menyublim menjadi uap ungu saat dipanaskan."
+    },
+    {
+        "number": 54,
+        "symbol": "Xe",
+        "name": "Xenon",
+        "fact": "Gas mulia berat; dipakai pada lampu sorot berintensitas tinggi dan pendorong ion."
+    },
+    {
+        "number": 55,
+        "symbol": "Cs",
+        "name": "Cesium",
+        "fact": "Digunakan sebagai standar definisi detik pada jam atom."
+    },
+    {
+        "number": 56,
+        "symbol": "Ba",
+        "name": "Barium",
+        "fact": "Sulfatnya dipakai sebagai kontras pencitraan medis saluran cerna."
+    },
+    {
+        "number": 57,
+        "symbol": "La",
+        "name": "Lanthanum",
+        "fact": "Dipakai pada lensa optik khusus dan paduan baterai NiMH."
+    },
+    {
+        "number": 58,
+        "symbol": "Ce",
+        "name": "Cerium",
+        "fact": "Lantanida paling melimpah; dipakai pada katalis dan pemolesan kaca."
+    },
+    {
+        "number": 59,
+        "symbol": "Pr",
+        "name": "Praseodymium",
+        "fact": "Dipakai pada kaca tukang las, magnet, dan pewarna kaca/keramik."
+    },
+    {
+        "number": 60,
+        "symbol": "Nd",
+        "name": "Neodymium",
+        "fact": "Bahan utama magnet permanen neodimium yang sangat kuat."
+    },
+    {
+        "number": 61,
+        "symbol": "Pm",
+        "name": "Promethium",
+        "fact": "Hampir seluruhnya radioaktif; dipakai pada baterai nuklir skala kecil khusus."
+    },
+    {
+        "number": 62,
+        "symbol": "Sm",
+        "name": "Samarium",
+        "fact": "Dipakai pada magnet samarium-kobalt yang tahan suhu tinggi."
+    },
+    {
+        "number": 63,
+        "symbol": "Eu",
+        "name": "Europium",
+        "fact": "Dipakai sebagai fosfor merah/biru pada layar dan pencahayaan."
+    },
+    {
+        "number": 64,
+        "symbol": "Gd",
+        "name": "Gadolinium",
+        "fact": "Memiliki sifat paramagnetik kuat; dipakai sebagai agen kontras MRI."
+    },
+    {
+        "number": 65,
+        "symbol": "Tb",
+        "name": "Terbium",
+        "fact": "Dipakai pada fosfor hijau, sensor, dan aktuator magnetostriktif."
+    },
+    {
+        "number": 66,
+        "symbol": "Dy",
+        "name": "Dysprosium",
+        "fact": "Membantu mempertahankan kekuatan magnet pada suhu tinggi."
+    },
+    {
+        "number": 67,
+        "symbol": "Ho",
+        "name": "Holmium",
+        "fact": "Memiliki momen magnetik paling besar di antara unsur yang terjadi alami."
+    },
+    {
+        "number": 68,
+        "symbol": "Er",
+        "name": "Erbium",
+        "fact": "Sangat penting sebagai penguat sinyal pada jaringan serat optik."
+    },
+    {
+        "number": 69,
+        "symbol": "Tm",
+        "name": "Thulium",
+        "fact": "Salah satu lantanida paling jarang; dipakai pada sumber radiasi portabel."
+    },
+    {
+        "number": 70,
+        "symbol": "Yb",
+        "name": "Ytterbium",
+        "fact": "Dipakai pada laser serat optik dan jam optik berpresisi tinggi."
+    },
+    {
+        "number": 71,
+        "symbol": "Lu",
+        "name": "Lutetium",
+        "fact": "Lantanida terpadat dan terkeras; dipakai pada detektor pencitraan medis (PET)."
+    },
+    {
+        "number": 72,
+        "symbol": "Hf",
+        "name": "Hafnium",
+        "fact": "Sangat mirip zirkonium; dipakai pada batang kendali reaktor nuklir."
+    },
+    {
+        "number": 73,
+        "symbol": "Ta",
+        "name": "Tantalum",
+        "fact": "Sangat tahan korosi; dipakai pada kapasitor elektronik berkapasitas tinggi."
+    },
+    {
+        "number": 74,
+        "symbol": "W",
+        "name": "Tungsten",
+        "fact": "Memiliki titik leleh tertinggi di antara semua logam murni."
+    },
+    {
+        "number": 75,
+        "symbol": "Re",
+        "name": "Rhenium",
+        "fact": "Salah satu unsur terpadat; dipakai pada paduan super mesin jet."
+    },
+    {
+        "number": 76,
+        "symbol": "Os",
+        "name": "Osmium",
+        "fact": "Salah satu unsur dengan massa jenis tertinggi di alam."
+    },
+    {
+        "number": 77,
+        "symbol": "Ir",
+        "name": "Iridium",
+        "fact": "Sangat tahan korosi; lapisan batas K-Pg kaya iridium terkait dampak asteroid."
+    },
+    {
+        "number": 78,
+        "symbol": "Pt",
+        "name": "Platinum",
+        "fact": "Logam mulia tahan korosi; dipakai pada katalis kimia dan perhiasan."
+    },
+    {
+        "number": 79,
+        "symbol": "Au",
+        "name": "Gold",
+        "fact": "Sangat mudah ditempa, tidak mudah terkorosi, dan konduktor yang baik."
+    },
+    {
+        "number": 80,
+        "symbol": "Hg",
+        "name": "Mercury",
+        "fact": "Satu-satunya logam yang berwujud cair pada suhu dan tekanan standar."
+    },
+    {
+        "number": 81,
+        "symbol": "Tl",
+        "name": "Thallium",
+        "fact": "Logam lunak beracun; pernah dipakai pada aplikasi optik dan elektronik khusus."
+    },
+    {
+        "number": 82,
+        "symbol": "Pb",
+        "name": "Lead",
+        "fact": "Padat, lunak, dan sering dipakai sebagai perisai radiasi serta baterai aki."
+    },
+    {
+        "number": 83,
+        "symbol": "Bi",
+        "name": "Bismuth",
+        "fact": "Kristalnya sering membentuk pola tangga warna-warni; toksisitas relatif rendah."
+    },
+    {
+        "number": 84,
+        "symbol": "Po",
+        "name": "Polonium",
+        "fact": "Unsur radioaktif langka yang ditemukan oleh Marie dan Pierre Curie."
+    },
+    {
+        "number": 85,
+        "symbol": "At",
+        "name": "Astatine",
+        "fact": "Salah satu unsur paling langka yang terjadi secara alami di kerak Bumi."
+    },
+    {
+        "number": 86,
+        "symbol": "Rn",
+        "name": "Radon",
+        "fact": "Gas mulia radioaktif yang terbentuk dari peluruhan radium dan uranium."
+    },
+    {
+        "number": 87,
+        "symbol": "Fr",
+        "name": "Francium",
+        "fact": "Logam alkali radioaktif yang sangat langka dan cepat meluruh."
+    },
+    {
+        "number": 88,
+        "symbol": "Ra",
+        "name": "Radium",
+        "fact": "Unsur radioaktif yang dulu dikenal dari berpendarnya cat jam bercahaya."
+    },
+    {
+        "number": 89,
+        "symbol": "Ac",
+        "name": "Actinium",
+        "fact": "Radioaktif kuat; memancarkan cahaya kebiruan di udara gelap akibat ionisasi."
+    },
+    {
+        "number": 90,
+        "symbol": "Th",
+        "name": "Thorium",
+        "fact": "Dapat dimanfaatkan sebagai bahan bakar alternatif dalam siklus reaktor nuklir."
+    },
+    {
+        "number": 91,
+        "symbol": "Pa",
+        "name": "Protactinium",
+        "fact": "Unsur radioaktif langka dan mahal; produk peluruhan uranium."
+    },
+    {
+        "number": 92,
+        "symbol": "U",
+        "name": "Uranium",
+        "fact": "Bahan bakar utama reaktor fisi nuklir; isotop U-235 dapat dibelah."
+    },
+    {
+        "number": 93,
+        "symbol": "Np",
+        "name": "Neptunium",
+        "fact": "Unsur transuranium pertama yang ditemukan; dihasilkan di reaktor nuklir."
+    },
+    {
+        "number": 94,
+        "symbol": "Pu",
+        "name": "Plutonium",
+        "fact": "Digunakan pada reaktor nuklir dan generator radioisotop wahana antariksa."
+    },
+    {
+        "number": 95,
+        "symbol": "Am",
+        "name": "Americium",
+        "fact": "Isotop Am-241 banyak digunakan pada detektor asap ionisasi."
+    },
+    {
+        "number": 96,
+        "symbol": "Cm",
+        "name": "Curium",
+        "fact": "Unsur sintetis radioaktif; dipakai pada spektrometer alfa misi antariksa."
+    },
+    {
+        "number": 97,
+        "symbol": "Bk",
+        "name": "Berkelium",
+        "fact": "Unsur sintetis radioaktif; dinamai dari kota Berkeley, California."
+    },
+    {
+        "number": 98,
+        "symbol": "Cf",
+        "name": "Californium",
+        "fact": "Pemancar neutron kuat; dipakai pada analisis aktivasi neutron dan startup reaktor."
+    },
+    {
+        "number": 99,
+        "symbol": "Es",
+        "name": "Einsteinium",
+        "fact": "Unsur sintetis radioaktif; dinamai untuk menghormati Albert Einstein."
+    },
+    {
+        "number": 100,
+        "symbol": "Fm",
+        "name": "Fermium",
+        "fact": "Unsur sintetis berat; dinamai untuk menghormati Enrico Fermi."
+    },
+    {
+        "number": 101,
+        "symbol": "Md",
+        "name": "Mendelevium",
+        "fact": "Dinamai untuk menghormati Dmitri Mendeleev, perancang tabel periodik."
+    },
+    {
+        "number": 102,
+        "symbol": "No",
+        "name": "Nobelium",
+        "fact": "Unsur sintetis; dinamai untuk menghormati Alfred Nobel."
+    },
+    {
+        "number": 103,
+        "symbol": "Lr",
+        "name": "Lawrencium",
+        "fact": "Aktinida terakhir; dinamai untuk menghormati Ernest O. Lawrence."
+    },
+    {
+        "number": 104,
+        "symbol": "Rf",
+        "name": "Rutherfordium",
+        "fact": "Unsur transaktinida sintetis; dinamai untuk menghormati Ernest Rutherford."
+    },
+    {
+        "number": 105,
+        "symbol": "Db",
+        "name": "Dubnium",
+        "fact": "Unsur sintetis radioaktif; dinamai dari kota Dubna di Rusia."
+    },
+    {
+        "number": 106,
+        "symbol": "Sg",
+        "name": "Seaborgium",
+        "fact": "Unsur sintetis; dinamai untuk menghormati Glenn T. Seaborg."
+    },
+    {
+        "number": 107,
+        "symbol": "Bh",
+        "name": "Bohrium",
+        "fact": "Unsur sintetis radioaktif; dinamai untuk menghormati Niels Bohr."
+    },
+    {
+        "number": 108,
+        "symbol": "Hs",
+        "name": "Hassium",
+        "fact": "Unsur sintetis; dinamai dari negara bagian Hesse di Jerman."
+    },
+    {
+        "number": 109,
+        "symbol": "Mt",
+        "name": "Meitnerium",
+        "fact": "Unsur sintetis; dinamai untuk menghormati Lise Meitner."
+    },
+    {
+        "number": 110,
+        "symbol": "Ds",
+        "name": "Darmstadtium",
+        "fact": "Unsur sintetis; dinamai dari kota Darmstadt di Jerman."
+    },
+    {
+        "number": 111,
+        "symbol": "Rg",
+        "name": "Roentgenium",
+        "fact": "Unsur sintetis; dinamai untuk menghormati Wilhelm Röntgen."
+    },
+    {
+        "number": 112,
+        "symbol": "Cn",
+        "name": "Copernicium",
+        "fact": "Unsur berat sintetis; dinamai untuk menghormati Nicolaus Copernicus."
+    },
+    {
+        "number": 113,
+        "symbol": "Nh",
+        "name": "Nihonium",
+        "fact": "Unsur sintetis pertama yang ditemukan di Asia (RIKEN, Jepang)."
+    },
+    {
+        "number": 114,
+        "symbol": "Fl",
+        "name": "Flerovium",
+        "fact": "Unsur superberat sintetis; dinamai dari Laboratorium Flerov."
+    },
+    {
+        "number": 115,
+        "symbol": "Mc",
+        "name": "Moscovium",
+        "fact": "Unsur superberat sintetis; dinamai dari wilayah Moskow."
+    },
+    {
+        "number": 116,
+        "symbol": "Lv",
+        "name": "Livermorium",
+        "fact": "Unsur superberat sintetis; dinamai dari Lawrence Livermore National Laboratory."
+    },
+    {
+        "number": 117,
+        "symbol": "Ts",
+        "name": "Tennessine",
+        "fact": "Unsur halogen superberat sintetis; dinamai dari negara bagian Tennessee."
+    },
+    {
+        "number": 118,
+        "symbol": "Og",
+        "name": "Oganesson",
+        "fact": "Gas mulia superberat sintetis dengan nomor atom tertinggi saat ini (118)."
+    }
+]
